@@ -1,8 +1,8 @@
 {
   "profile": {
-    "monthlyIncome": 4000,
+    "monthlyIncome": 5000,
     "extraIncome": 0,
-    "fixedExpense": 100,
+    "fixedExpense": 50,
     "savingGoal": 1000,
     "remainingDays": "21",
     "style": "balanced",

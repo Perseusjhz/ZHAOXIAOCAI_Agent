@@ -723,8 +723,24 @@ function PlanScreen({onNav,accent,accentInk,navStyle,chatOpen}){
   function syncFromDB(){
     fetch('/api/home-stats').then(r=>r.json()).then(d=>{
       if(!d.dailyBudget) return;
+      const profile=d.profile||{};
       setResult(prev=>{
-        if(!prev) return prev; // 没有计划时不覆盖
+        if(!prev){
+          // 没有本地计划时，用服务器 profile 自动初始化
+          if(!profile.monthlyIncome) return prev;
+          const auto={
+            monthlyIncome:String(profile.monthlyIncome),
+            extraIncome:String(profile.extraIncome||0),
+            fixedExpense:String(profile.fixedExpense||0),
+            savingGoal:String(profile.savingGoal||0),
+            dailyBudget:d.dailyBudget,
+            weeklyBudget:d.weeklyBudget,
+            monthlySpendable:d.spendable,
+            feasibility:d.feasibility||'可行',
+          };
+          setLS('mb_plan',auto);
+          return auto;
+        }
         return {...prev,
           dailyBudget:d.dailyBudget,
           weeklyBudget:d.weeklyBudget,
@@ -733,8 +749,6 @@ function PlanScreen({onNav,accent,accentInk,navStyle,chatOpen}){
           feasibility:d.feasibility||prev.feasibility,
         };
       });
-      // 同步 form 里的收入字段（如 agent 更新了奖学金等）
-      const profile=d.profile||{};
       if(profile.monthlyIncome) setForm(prev=>({...prev,
         monthlyIncome:String(profile.monthlyIncome),
         extraIncome:String(profile.extraIncome||0),
