@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"/>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <title>招小财</title>
 <!-- 原版 CSS，一字未改 -->
@@ -11,7 +11,7 @@
 /* ── App shell ── */
 html,body,#root { height:100%; margin:0; overflow:hidden; }
 body { background:var(--bg-0); }
-#root { max-width:430px; margin:0 auto; position:relative; height:100vh; overflow:hidden; }
+#root { max-width:430px; margin:0 auto; position:relative; height:100dvh; overflow:hidden; }
 .top-safe { height:env(safe-area-inset-top,10px); flex-shrink:0; }
 
 /* ── 毛玻璃 token ── */
@@ -2411,7 +2411,7 @@ function App(){
   const props={onNav:nav,accent:ACCENT,accentInk:ACCENT_INK,navStyle:'fab',chatOpen};
 
   return(
-    <div style={{height:'100vh',display:'flex',flexDirection:'column',position:'relative',overflow:'hidden',maxWidth:430,margin:'0 auto',background:'var(--bg-0)'}}>
+    <div style={{height:'100dvh',display:'flex',flexDirection:'column',position:'relative',overflow:'hidden',maxWidth:430,margin:'0 auto',background:'var(--bg-0)'}}>
       <div className="top-safe"/>
       <div style={{flex:1,position:'relative',overflow:'hidden'}}>
         {screen==='home'   && <HomeScreen    {...props}/>}

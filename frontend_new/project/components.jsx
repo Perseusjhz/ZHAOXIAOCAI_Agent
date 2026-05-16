@@ -146,7 +146,7 @@ function BottomNav({ active, onNav, style = 'fab', accent = '#c8ff3a', chatOpen 
     const all = [...items.slice(0, 2), { id: 'chat', label: '搭子', Icon: Icon.Spark }, ...items.slice(2)];
     return (
       <div style={{
-        position: 'absolute', bottom: 16, left: 16, right: 16, height: 56,
+        position: 'absolute', bottom: 'calc(16px + env(safe-area-inset-bottom, 0px))', left: 16, right: 16, height: 56,
         borderRadius: 999, display: 'flex',
         background: 'rgba(255,255,255,0.65)',
         backdropFilter: 'blur(28px) saturate(180%)',
@@ -174,7 +174,7 @@ function BottomNav({ active, onNav, style = 'fab', accent = '#c8ff3a', chatOpen 
 
   // default: FAB style
   return (
-    <div style={{ position: 'absolute', bottom: 14, left: 14, right: 14, height: 64, zIndex: 60 }}>
+    <div style={{ position: 'absolute', bottom: 'calc(14px + env(safe-area-inset-bottom, 0px))', left: 14, right: 14, height: 64, zIndex: 60 }}>
       {/* center FAB */}
       {/* tooltip above FAB */}
       {!chatOpen && <div style={{
