@@ -1,14 +1,14 @@
 {
   "profile": {
-    "monthlyIncome": "5000",
-    "extraIncome": "0",
-    "fixedExpense": "50",
+    "monthlyIncome": 4000,
+    "extraIncome": 0,
+    "fixedExpense": 100,
     "savingGoal": 1000,
     "remainingDays": "21",
     "style": "balanced",
-    "dailyBudget": 188,
-    "weeklyBudget": 1316,
-    "monthlySpendable": 3950,
+    "dailyBudget": 197,
+    "weeklyBudget": 1379,
+    "monthlySpendable": 2950,
     "feasibility": "较可行",
     "savedAmount": 320,
     "streak": 3,
@@ -321,32 +321,18 @@
     },
     {
       "date": "2026-05-16",
-      "total": 157,
+      "total": 91,
       "items": [
-        "食堂¥15",
-        "外卖¥30",
-        "饮料¥6",
-        "衣服¥100",
-        "饮料¥6"
+        "食堂¥18",
+        "奶茶¥16",
+        "外卖¥35",
+        "打车¥22"
       ],
       "catTotals": {
-        "necessary": 115,
-        "optimizable": 42,
+        "necessary": 18,
+        "optimizable": 73,
         "impulsive": 0,
         "learning": 0
-      },
-      "categories": {
-        "necessary": [
-          "食堂 ¥15",
-          "衣服 ¥100"
-        ],
-        "optimizable": [
-          "外卖 ¥30",
-          "饮料 ¥6",
-          "饮料 ¥6"
-        ],
-        "impulsive": [],
-        "learning": []
       },
       "overBudget": false,
       "overAmount": 0
