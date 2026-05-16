@@ -1,0 +1,10 @@
+{
+  "name": "zhaoshang-moneybuddy",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cd backend_new && node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
